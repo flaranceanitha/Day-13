@@ -1,0 +1,95 @@
+package seleniumpractice;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ElementMethods {
+
+public static void main(String[] args) {
+ 		// TODO Auto-generated method stub
+ 	String url ="https://www.hyrtutorials.com/p/basic-controls.html";
+ 	WebDriver driver = new ChromeDriver();
+ 	driver.get(url);
+ 	WebElement FirstName =driver.findElement(By.id("firstName"));
+ 	FirstName.sendKeys("Flarance");
+ 	WebElement LastName =driver.findElement(By.id("lastName"));
+ 	LastName.sendKeys("Anitha");
+ 	WebElement Gender = driver.findElement(By.id("femalerb"));
+ 	Gender.click();
+ 	WebElement Language = driver.findElement(By.id("englishchbx"));
+ 	Language.click();
+ 	WebElement Email =driver.findElement(By.id("email"));
+ 	Email.sendKeys("flaranceanitha@gmail.com");
+ 	WebElement Password =driver.findElement(By.id("password"));
+ 	Password.sendKeys("Melvin@2007");
+ 	WebElement Registration =driver.findElement(By.id("registerbtn"));
+ 	Registration.click();
+ 	}
+
+}
+
+package seleniumpractice;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ElementMethods {
+
+public static void main(String[] args) {
+ 		// TODO Auto-generated method stub
+ 	String url ="https://www.hyrtutorials.com/p/basic-controls.html";
+ 	WebDriver driver = new ChromeDriver();
+ 	driver.get(url);
+ 	WebElement FirstName =driver.findElement(By.id("firstName"));
+ 	FirstName.sendKeys("Flarance");
+ 	WebElement LastName =driver.findElement(By.id("lastName"));
+ 	LastName.sendKeys("Anitha");
+ 	WebElement Gender = driver.findElement(By.id("femalerb"));
+ 	Gender.click();
+ 	WebElement Language = driver.findElement(By.id("hindichbx"));
+ 	Language.click();
+ 	WebElement Email =driver.findElement(By.id("email"));
+ 	Email.sendKeys("flaranceanitha@gmail.com");
+ 	WebElement Password =driver.findElement(By.id("password"));
+ 	Password.sendKeys("Melvin@2007");
+ 	WebElement Registration =driver.findElement(By.id("registerbtn"));
+ 	Registration.click();
+ 	}
+
+}
+
+package seleniumpractice;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class ElementMethods {
+
+public static void main(String[] args) {
+ 		// TODO Auto-generated method stub
+ 	String url ="https://www.hyrtutorials.com/p/basic-controls.html";
+ 	WebDriver driver = new ChromeDriver();
+ 	driver.get(url);
+ 	WebElement FirstName =driver.findElement(By.id("firstName"));
+ 	FirstName.sendKeys("Flarance");
+ 	WebElement LastName =driver.findElement(By.id("lastName"));
+ 	LastName.sendKeys("Anitha");
+ 	WebElement Gender = driver.findElement(By.id("femalerb"));
+ 	Gender.click();
+ 	WebElement Language = driver.findElement(By.id("hindichbx"));
+ 	Language.click();
+ 	WebElement Email =driver.findElement(By.id("email"));
+ 	Email.sendKeys("flaranceanitha@gmail.com");
+ 	WebElement Password =driver.findElement(By.id("password"));
+ 	Password.sendKeys("Melvin@2007");
+ 	WebElement Clear =driver.findElement(By.id("clearbtn"));
+ 	Clear.click();
+ 	}
+
+}
