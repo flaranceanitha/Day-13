@@ -1,3 +1,5 @@
+Navigate to the site https://www.hyrtutorials.com/p/basic-controls.html and Register after filling all the required details.
+
 package seleniumpractice;
 
 import org.openqa.selenium.By;
